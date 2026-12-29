@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">EF monogram</title>
+  <rect width="64" height="64" rx="10" fill="#0b1420"/>
+  <path d="M13 17h16v6H19v6h9v6h-9v6h10v6H13V17Zm23 0h16v6H42v7h9v6h-9v11h-6V17Z" fill="#f2f7fa"/>
+  <circle cx="52" cy="47" r="4" fill="#55d6e9"/>
+</svg>
